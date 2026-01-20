@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "410312783981",
+    "project_id": "rushdeli",
+    "storage_bucket": "rushdeli.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410312783981:android:6cabd555271182b1e86764",
+        "android_client_info": {
+          "package_name": "com.rush.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY_DoR6Repo_xPBfokusqf0-0_zvPJ9yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410312783981:android:bce3a256e7a1d486e86764",
+        "android_client_info": {
+          "package_name": "com.rush.consumer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY_DoR6Repo_xPBfokusqf0-0_zvPJ9yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410312783981:android:8dd4aaab14513eb8e86764",
+        "android_client_info": {
+          "package_name": "com.rushdeli.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY_DoR6Repo_xPBfokusqf0-0_zvPJ9yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
